@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <title>for loop</title>
+</head>
+<body>
+    <h1>For loop</h1>
+    <div id="output"></div>
+    <button onclick="forloop()">Select</button>
+    <script>
+        function forloop(){
+            let result = ""
+            for (let i =1;i <= 10; i++) {
+                result += i + "<br>";
+            document.getElementById("output").innerHTML = result;
+            }     
+           }
+    </script>
+    <h1>Product manager</h1>
+    <input type="text" id="product-name" placeholder="Enter product name">
+    <button onclick="addproduct()">Add product</button>
+    <div class="product" id="product-list"></div>
+    <div></div>
+    <script>
+        function addproduct(){
+            const productName = document.getElementById("product-name").value;
+            if(productName) {
+                const productList = document.getElementById("product-list");
+                const newProduct = document.createElement('div');
+                newProduct.textContent = productName;
+                productList.appendChild(newProduct);
+                document.getElementById('product-name').value = '';
+            }else {
+                alert('plese enter a product name.')
+            }
+                }
+
+    </script>
+</body>
+</html>

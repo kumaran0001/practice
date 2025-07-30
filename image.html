@@ -1,0 +1,19 @@
+<html lang="en">
+<head>
+    <title>Image web</title>
+</head>
+<body>
+    <h1>Click the Image</h1>
+    <img id= "i" src="cat.jpeg" onclick="change()" alt="b.webp">
+</body>
+<script>
+    function change() {
+        const img = document.getElementById("i");
+        if(img.src.match("cat")) {
+            img.src = "b.webp";
+        }else {
+            img.src = "cat.jpeg";
+        }
+    }
+</script>
+</html>
